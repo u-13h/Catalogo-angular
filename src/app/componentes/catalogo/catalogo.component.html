@@ -1,0 +1,10 @@
+<h2>Catálogo</h2>
+
+<div *ngFor="let product of productos; trackBy: trackById">
+  <h1>{{ product.name }}</h1>
+  <h2>Precio: {{ product.price }}</h2>
+  <h3>{{ product.descripcion }}</h3>
+  <img [src]="'assets/' + product.imagen" alt="{{ product.name }}" width="150">
+</div>
+
+<p *ngIf="productos.length === 0">No se encontraron productos.</p>
